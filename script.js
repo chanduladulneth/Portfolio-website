@@ -9,6 +9,7 @@
   const backToTop = document.querySelector(".back-to-top");
   const progressBar = document.querySelector(".scroll-progress span");
   const typingText = document.querySelector("#typing-text");
+  const header = document.querySelector(".site-header");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   // Restore a saved theme, otherwise use the visitor's system preference.
@@ -52,6 +53,32 @@
   });
 
   navLinks.forEach((link) => link.addEventListener("click", closeMenu));
+
+  // Smoothly scroll to in-page targets while accounting for the fixed header.
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener("click", (event) => {
+      const targetId = link.getAttribute("href");
+      if (!targetId || targetId === "#") return;
+
+      const target = document.querySelector(targetId);
+      if (!target) return;
+
+      event.preventDefault();
+      closeMenu();
+
+      const headerOffset = header.offsetHeight + 36;
+      const targetTop = targetId === "#hero"
+        ? 0
+        : target.getBoundingClientRect().top + window.scrollY - headerOffset;
+
+      window.scrollTo({
+        top: targetTop,
+        behavior: reducedMotion.matches ? "auto" : "smooth"
+      });
+
+      history.replaceState(null, "", targetId);
+    });
+  });
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeMenu();
