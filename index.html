@@ -1,103 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chandula Dulneth | Software Engineering Student</title>
-<meta name="description" content="Portfolio of Chandula Dulneth, a software engineering student at IJSE, Sri Lanka, building Java applications.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Chandula Dulneth, a software engineering student at IJSE, Sri Lanka, building Java applications.">
+  <meta name="theme-color" content="#07111f">
+  <title>Chandula Dulneth | Software Engineering Student</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<header class="nav wrap">
-  <a class="brand" href="#top">Chandula Dulneth</a>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-<main id="top">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <h1>Chandula<br>Dulneth</h1>
-      <p class="lead">Software engineering student at IJSE, building Java applications for real business problems.</p>
-      <p class="actions">
-        <a class="btn solid" href="#projects">See my projects</a>
-        <a class="btn" href="https://github.com/chanduladulneth" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/chandula-dulneth-11b697385/" target="_blank" rel="noopener">LinkedIn</a>
-      </p>
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="brand" href="#hero" aria-label="Chandula Dulneth, back to home">
+        <span class="brand-mark">CD</span>
+        <span>Chandula Dulneth</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Toggle color theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V2m0 20v-2M4 12H2m20 0h-2m-2.34-5.66-1.42-1.42M7.76 18.66l-1.42 1.42m12.32 0-1.42-1.42M7.76 5.34 6.34 3.92M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg>
+      </button>
     </div>
-    <img src="photo.jpg" width="337" height="421" alt="Portrait of Chandula Dulneth in a black suit">
-  </div>
-</section>
+  </header>
 
-<section id="about" class="wrap split">
-  <h2>About me</h2>
-  <div>
-    <p>I’m an energetic and ambitious person who takes a mature, responsible approach to every task. I work well with others to reach a goal on time and to a high standard.</p>
-    <p>Away from the keyboard, I’m a National Full Contact Karate Champion. At school I played on the chess and cricket teams, was part of the media unit and won a singing competition.</p>
-  </div>
-</section>
+  <main>
+    <section class="hero section" id="hero">
+      <div class="hero-orb orb-one" aria-hidden="true"></div>
+      <div class="hero-orb orb-two" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Available for opportunities</p>
+          <h1>Chandula<br><span>Dulneth</span></h1>
+          <p class="role-line"><span id="typing-text" aria-live="polite"></span><span class="typing-cursor" aria-hidden="true"></span></p>
+          <p class="lead">Software engineering student at IJSE, building Java applications for real business problems.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">See my projects <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="https://github.com/chanduladulneth" target="_blank" rel="noopener">GitHub</a>
+            <a class="button button-ghost" href="https://www.linkedin.com/in/chandula-dulneth-11b697385/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
 
-<section id="projects" class="wrap split">
-  <h2>Projects</h2>
-  <div>
-    <article>
-      <h3>DC Royal Printing Management System</h3>
-      <p>A desktop system to manage a 3D, DTF and UV printing business, including a printing operator screen.</p>
-      <p class="tech">Java, JavaFX, Scene Builder, MySQL, Maven</p>
-      <a href="https://github.com/chanduladulneth/1-semester-final-project" target="_blank" rel="noopener">View code</a>
-    </article>
-    <article>
-      <h3>Fleet Rental Management System</h3>
-      <p>A console application for OOP coursework: register customers and vehicles, create and return rentals, and view reports. Background threads print fleet status and overdue alerts.</p>
-      <p class="tech">Java, object-oriented programming, lambdas, multithreading</p>
-      <a href="https://github.com/chanduladulneth/campus-OOP-project-" target="_blank" rel="noopener">View code</a>
-    </article>
-    <article>
-      <h3>Miss &amp; Mr Salon Management System</h3>
-      <p>A campus project to manage a salon with branches in Maharagama, Thalawathugoda and Padukka.</p>
-    </article>
-  </div>
-</section>
+        <div class="portrait-wrap reveal">
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <img src="photo.jpg" width="337" height="421" alt="Portrait of Chandula Dulneth in a black suit">
+          <div class="portrait-tag"><span></span> IJSE Student</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span></span> Scroll to explore</a>
+    </section>
 
-<section id="skills" class="wrap split">
-  <h2>Skills</h2>
-  <dl>
-    <dt>Programming</dt><dd>Java, object-oriented programming, HTML, CSS</dd>
-    <dt>Tools and data</dt><dd>JavaFX, Scene Builder, MySQL, Maven, NetBeans, Git and GitHub</dd>
-    <dt>Office</dt><dd>Word, Excel, PowerPoint</dd>
-    <dt>Languages</dt><dd>Sinhala (fluent), English (intermediate), Tamil (basic)</dd>
-  </dl>
-</section>
+    <section id="about" class="section">
+      <div class="wrap section-grid">
+        <div class="section-heading reveal">
+          <p class="section-kicker">01 / About</p>
+          <h2>Building with purpose,<br><span>learning with energy.</span></h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>I’m an energetic and ambitious person who takes a mature, responsible approach to every task. I work well with others to reach a goal on time and to a high standard.</p>
+          <p>Away from the keyboard, I’m a National Full Contact Karate Champion. At school I played on the chess and cricket teams, was part of the media unit and won a singing competition.</p>
+          <div class="about-stats">
+            <div><strong>Java</strong><span>Core focus</span></div>
+            <div><strong>IJSE</strong><span>Student</span></div>
+            <div><strong>SL</strong><span>Based in Sri Lanka</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<section id="education" class="wrap split">
-  <h2>Education</h2>
-  <ul class="edu">
-    <li><h3>Higher Diploma in Software Engineering</h3><p>IJSE, Sri Lanka. Currently studying.</p></li>
-    <li><h3>Advanced Diploma in Hardware and Networking Professional</h3><p>ABE UK. Currently following.</p></li>
-    <li><h3>Microsoft Azure Fundamentals (AZ-900)</h3></li>
-    <li><h3>Foundation in Computer Science</h3><p>IJSE, 2025</p></li>
-    <li><h3>Advanced Certificate in Spoken English</h3><p>British Way English Academy, 2024. Honor pass.</p></li>
-    <li><h3>Certificate in MS Office Package</h3><p>Currently following.</p></li>
-    <li><h3>G.C.E. Ordinary Level</h3><p>2020. A passes in Mathematics, IT, History, Business and Accounting, Music and Buddhism.</p></li>
-  </ul>
-</section>
-</main>
+    <section id="skills" class="section">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <p class="section-kicker">02 / Skills</p>
+          <h2>Tools &amp; <span>capabilities.</span></h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">{ }</div>
+            <h3>Programming</h3>
+            <div class="skill-tags">
+              <span>Java</span><span>Object-oriented programming</span><span>HTML</span><span>CSS</span>
+            </div>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">⌘</div>
+            <h3>Tools &amp; data</h3>
+            <div class="skill-tags">
+              <span>JavaFX</span><span>Scene Builder</span><span>MySQL</span><span>Maven</span><span>NetBeans</span><span>Git &amp; GitHub</span>
+            </div>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">▦</div>
+            <h3>Office</h3>
+            <div class="skill-tags"><span>Word</span><span>Excel</span><span>PowerPoint</span></div>
+          </article>
+          <article class="skill-card glass-card reveal">
+            <div class="skill-icon">◎</div>
+            <h3>Languages</h3>
+            <div class="skill-tags">
+              <span>Sinhala <small>Fluent</small></span><span>English <small>Intermediate</small></span><span>Tamil <small>Basic</small></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<footer id="contact">
-  <div class="wrap">
-    <h2>Let’s work together</h2>
-    <p>I’d be glad to hear about internships, junior roles and projects.</p>
-    <a class="mail" href="mailto:chanduladulneth@gmail.com">chanduladulneth@gmail.com</a>
-    <p>Wattala, Sri Lanka</p>
-  </div>
-</footer>
+    <section id="projects" class="section">
+      <div class="wrap">
+        <div class="section-heading project-heading reveal">
+          <div>
+            <p class="section-kicker">03 / Projects</p>
+            <h2>Selected <span>work.</span></h2>
+          </div>
+          <p>Practical software built to solve real-world and campus problems.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card glass-card reveal">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-status">Desktop App</span>
+            </div>
+            <h3>DC Royal Printing Management System</h3>
+            <p>A desktop system to manage a 3D, DTF and UV printing business, including a printing operator screen.</p>
+            <div class="project-tech"><span>Java</span><span>JavaFX</span><span>Scene Builder</span><span>MySQL</span><span>Maven</span></div>
+            <a href="https://github.com/chanduladulneth/1-semester-final-project" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-status">Console App</span>
+            </div>
+            <h3>Fleet Rental Management System</h3>
+            <p>A console application for OOP coursework: register customers and vehicles, create and return rentals, and view reports. Background threads print fleet status and overdue alerts.</p>
+            <div class="project-tech"><span>Java</span><span>OOP</span><span>Lambdas</span><span>Multithreading</span></div>
+            <a href="https://github.com/chanduladulneth/campus-OOP-project-" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-status">Campus Project</span>
+            </div>
+            <h3>Miss &amp; Mr Salon Management System</h3>
+            <p>A campus project to manage a salon with branches in Maharagama, Thalawathugoda and Padukka.</p>
+            <div class="project-tech"><span>Java</span><span>Management</span><span>Multi-branch</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="wrap section-grid">
+        <div class="section-heading reveal">
+          <p class="section-kicker">04 / Education</p>
+          <h2>Learning path &amp;<br><span>certifications.</span></h2>
+        </div>
+        <ol class="timeline">
+          <li class="reveal"><span class="timeline-dot"></span><div><p class="timeline-meta">Currently studying</p><h3>Higher Diploma in Software Engineering</h3><p>IJSE, Sri Lanka.</p></div></li>
+          <li class="reveal"><span class="timeline-dot"></span><div><p class="timeline-meta">Currently following</p><h3>Advanced Diploma in Hardware and Networking Professional</h3><p>ABE UK.</p></div></li>
+          <li class="reveal"><span class="timeline-dot"></span><div><p class="timeline-meta">Certification</p><h3>Microsoft Azure Fundamentals (AZ-900)</h3></div></li>
+          <li class="reveal"><span class="timeline-dot"></span><div><p class="timeline-meta">2025</p><h3>Foundation in Computer Science</h3><p>IJSE.</p></div></li>
+          <li class="reveal"><span class="timeline-dot"></span><div><p class="timeline-meta">2024 · Honor pass</p><h3>Advanced Certificate in Spoken English</h3><p>British Way English Academy.</p></div></li>
+          <li class="reveal"><span class="timeline-dot"></span><div><p class="timeline-meta">Currently following</p><h3>Certificate in MS Office Package</h3></div></li>
+          <li class="reveal"><span class="timeline-dot"></span><div><p class="timeline-meta">2020</p><h3>G.C.E. Ordinary Level</h3><p>A passes in Mathematics, IT, History, Business and Accounting, Music and Buddhism.</p></div></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap footer-grid">
+      <div class="reveal">
+        <p class="section-kicker">05 / Contact</p>
+        <h2>Let’s build<br><span>something great.</span></h2>
+        <p>I’d be glad to hear about internships, junior roles and projects.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a class="email-link" href="mailto:chanduladulneth@gmail.com">
+          <span>Email me</span>
+          chanduladulneth@gmail.com
+          <b aria-hidden="true">↗</b>
+        </a>
+        <a href="https://github.com/chanduladulneth" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/chandula-dulneth-11b697385/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        <p>Wattala, Sri Lanka</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span id="year"></span> Chandula Dulneth</p>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 </body>
 </html>
